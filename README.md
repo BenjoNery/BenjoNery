@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @BenjoNery
 - 👀 I’m interested in learning java language
-- 🌱 I’m currently learning java,python,html,c/c++
+- 🌱 I’m currently learning lua scripting, blender, 3d/2d animation
 - 💞️ I’m looking to collaborate on Web Development and Game development
 - 📫 How to reach me Gmail: agraim.rebejoe2@gmail.com FB: Rebejoe Agriam
 
